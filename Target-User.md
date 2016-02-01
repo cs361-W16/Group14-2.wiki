@@ -1,0 +1,1 @@
+Our target users are people over the age of 50 with access to desktop computers.
