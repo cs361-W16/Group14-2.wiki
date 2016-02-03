@@ -1,0 +1,1 @@
+Our target layout on the desktop computer is a 1920x1080 monitor
