@@ -1,1 +1,1 @@
-Our target device is a desktop computer
+Our target device is a desktop computer running chrome
