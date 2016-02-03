@@ -1,1 +1,1 @@
-Our group has decided to target desktop computers with a 1920x1080 display.
+Our target device is a desktop computer
