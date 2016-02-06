@@ -1,1 +1,1 @@
-Our target users are people over the age of 50 with access to desktop computers.
+Our target users are people over the age of 50 with access to desktop computers. These users will be most likely to be interested in this card game. 
