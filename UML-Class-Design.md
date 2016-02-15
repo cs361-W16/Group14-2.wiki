@@ -1,6 +1,6 @@
 Current Class design:
 
-http://web.engr.oregonstate.edu/~grejucv/cs290/resources
+![Current](http://web.engr.oregonstate.edu/~grejucv/cs290/resources)
 
 Proposed Class design:
 
