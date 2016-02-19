@@ -8,4 +8,4 @@ Conversation:
     Each Suit consists of 1-7, Jack, Knight, and King. The "Ace" is 1, and is low. 
 -The game logic (such as remove and move) should work for both decks. 
 
-Confirmation: 
+Confirmation: The user begins at the Aces Up menu screen.They can choose between the Standard deck and the Spanish deck. The game has the same rules regardless of which version you select, but the decks have different cards. 
